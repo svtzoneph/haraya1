@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HARAYA</string>
+    <string name="app_description">HARAYA</string>
+    <string name="developer">Developer</string>
+    <string name="website">file:///android_asset/haraya.html</string>
+</resources>
